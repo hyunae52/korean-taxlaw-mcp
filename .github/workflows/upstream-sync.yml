@@ -1,7 +1,5 @@
 name: Automatic upstream sync
 on:
-  schedule:
-    - cron: "10 17 * * *" # 02:10 KST; before the harness update and 03:30 email.
   workflow_dispatch:
 permissions:
   contents: read
